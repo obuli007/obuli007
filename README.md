@@ -1,126 +1,137 @@
 
+<!-- ================================================== -->
+<!-- OBULIRAJ | GITHUB PROFILE README                   -->
+<!-- ================================================== -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:123B66,100:FF9900&height=200&section=header&text=OBULIRAJ&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=AWS%20CLOUD%20%7C%20DEVOPS%20ENGINEER&descSize=18&descAlignY=60&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:101C32,100:183B63&text=OBULIRAJ&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=AWS%20CLOUD%20%7C%20DEVOPS%20%7C%20CLOUD%20OPERATIONS&descSize=15&descAlignY=68&descColor=FF9900" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=AWS+Cloud+Infrastructure;Infrastructure+as+Code+%7C+Terraform;Docker+%7C+Jenkins+%7C+CI%2FCD;Building+and+Learning+Cloud+Technologies" />
+# Obuliraj
 
-<br/>
+### AWS Cloud Engineer | Junior DevOps Engineer
 
-<a href="https://github.com/obuli007">
-<img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://www.linkedin.com/in/obuli-raj-a75b2a143">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-<a href="mailto:obulirajs2016@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+Building practical cloud infrastructure, automation and deployment solutions using AWS and DevOps tools.
+
+[![GitHub](https://img.shields.io/badge/GitHub-obuli007-181717?style=flat-square&logo=github)](https://github.com/obuli007)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:obulirajs2016@gmail.com)
+![Location](https://img.shields.io/badge/Location-Salem%2C%20India-2563EB?style=flat-square)
 
 </div>
 
 ---
 
-## ABOUT ME
+## ABOUT
 
-Aspiring AWS Cloud & DevOps Engineer focused on cloud infrastructure, automation and deployment.
-
-- AWS Cloud infrastructure and services
-- Infrastructure automation using Terraform
-- Docker containerization and deployment
-- Jenkins, Git and CI/CD fundamentals
+- AWS & DevOps course completed at **FITA Academy**.
+- Practising cloud infrastructure, deployment automation and infrastructure management through hands-on projects.
+- Interested in entry-level opportunities in AWS Cloud, DevOps and Cloud Operations.
 
 ---
 
 ## TECHNICAL SKILLS
 
-<div align="center">
+### Cloud Computing
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=aws,linux,git,github,docker,jenkins,terraform,kubernetes,python,bash&theme=dark" />
-
-</div>
-
-### Cloud & Infrastructure
-`AWS` `EC2` `S3` `IAM` `VPC` `EBS` `EFS` `ALB` `Auto Scaling` `CloudWatch`
+`EC2` `S3` `IAM` `VPC` `Lambda` `Elastic Load Balancing` `Auto Scaling` `CloudWatch`
 
 ### DevOps & Automation
-`Git` `GitHub` `Jenkins` `Docker` `Terraform` `Kubernetes Fundamentals`
 
-### OS & Networking
-`Linux` `Bash` `Python Basics` `DNS` `TCP/UDP` `HTTP/HTTPS` `IP Addressing`
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+
+`Git` `GitHub` `Jenkins` `Docker` `CI/CD` `Terraform` `Kubernetes (Fundamentals)`
+
+### Operating Systems & Scripting
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Shell_Scripting-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+`Linux` `Shell Scripting`
+
+### Networking
+
+`DNS` `IP Addressing` `TCP/IP` `HTTP/HTTPS` `Load Balancing` `Security Groups`
 
 ---
 
 ## FEATURED PROJECTS
 
-### 01. AWS Infrastructure Automation | Terraform
+### 01. AWS DevOps CI/CD Pipeline Automation
 
-Modular AWS infrastructure deployment using Terraform with networking, load balancing and Auto Scaling.
+Automating application build and deployment workflows using DevOps tools.
 
-**Technologies:** AWS · Terraform · VPC · EC2 · ALB · ASG
+**Technologies:** AWS | Git | GitHub | Jenkins | Docker | CI/CD
 
-<a href="https://github.com/obuli007/aws-terraform-cloudops">
-<img src="https://img.shields.io/badge/Explore_Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[View Repository](REPLACE_WITH_CICD_REPOSITORY_URL)
 
 ---
 
-### 02. AWS DevOps CI/CD Project
+### 02. AWS High Availability Web Application
 
-Hands-on CI/CD project integrating Jenkins, Docker and AWS infrastructure for application deployment.
+Building a highly available web application architecture using Application Load Balancer and Auto Scaling.
 
-**Technologies:** AWS · Jenkins · Docker · GitHub · CI/CD
+**Technologies:** AWS | EC2 | ALB | Auto Scaling | VPC
 
-<a href="https://github.com/obuli007/aws-devops-cicd-project">
-<img src="https://img.shields.io/badge/Explore_Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[View Repository](REPLACE_WITH_HA_REPOSITORY_URL)
 
 ---
 
-### 03. AWS High Availability Web Infrastructure
+### 03. AWS CloudOps Infrastructure Automation Using Terraform
 
-AWS web infrastructure using EC2, Application Load Balancer, Target Groups and Auto Scaling.
+Provisioning and managing AWS infrastructure using reusable Terraform configurations and modules.
 
-**Technologies:** AWS · EC2 · ALB · Auto Scaling · Target Groups
+**Technologies:** AWS | Terraform | EC2 | VPC | ALB | Auto Scaling
 
-<a href="https://github.com/obuli007/aws-ha-web-project">
-<img src="https://img.shields.io/badge/Explore_Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[View Repository](REPLACE_WITH_TERRAFORM_REPOSITORY_URL)
 
 ---
 
-## GITHUB ACTIVITY
+## GITHUB STATISTICS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=obuli007&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=obuli007&show_icons=true&theme=transparent&hide_border=true&title_color=FF9900&icon_color=FF9900" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=obuli007&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=obuli007&layout=compact&theme=transparent&hide_border=true&title_color=FF9900" />
+
+<img width="95%" src="https://streak-stats.demolab.com?user=obuli007&theme=transparent&hide_border=true&ring=FF9900&fire=FF9900&currStreakLabel=FF9900" />
 
 </div>
 
 ---
 
-## CONNECT
+## TRAINING
+
+**AWS & DevOps – FITA Academy**
+
+Course completed.
+
+*Course completion is not an AWS professional certification.*
+
+---
+
+## CONTACT
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/obuli-raj-a75b2a143">
-<img src="https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-View%20Profile-181717?style=for-the-badge&logo=github)](https://github.com/obuli007)
 
-<a href="mailto:obulirajs2016@gmail.com">
-<img src="https://img.shields.io/badge/Email-obulirajs2016%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-**Open to AWS Cloud | Cloud Support | Cloud Operations | Junior DevOps Opportunities**
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:obulirajs2016@gmail.com)
 
 </div>
 
+---
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,50:123B66,100:0B1120&height=100&section=footer"/>
+**Open to Entry-Level Opportunities**
+
+AWS Cloud Engineer | Junior DevOps Engineer | Cloud Support Engineer | Cloud Operations Engineer | Junior SRE
 
 </div>
