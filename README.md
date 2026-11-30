@@ -1,196 +1,133 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,50:0F4C81,100:2563EB&text=OBULIRAJ&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=AWS%20CLOUD%20%7C%20DEVOPS%20ENGINEER&descSize=20&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1426,60:1B2B4B,100:FF9900&text=OBULIRAJ&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=AWS%20CLOUD%20%26%20DEVOPS%20ENGINEER%20%7C%20ASPIRING%20CLOUD%20PROFESSIONAL&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Obuliraj" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=AWS+Cloud+Infrastructure;DevOps+%7C+CI%2FCD+Automation;Terraform+%7C+Infrastructure+as+Code;Docker+%7C+Containerization;Always+Learning+%7C+Always+Building" />
+<a href="https://github.com/obuli007">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3500&pause=1500&color=FF9900&center=true&vCenter=true&width=640&lines=Building+and+automating+infrastructure+on+AWS;Terraform+%7C+Docker+%7C+Jenkins+%7C+Linux;Open+to+entry-level+AWS+Cloud+%26+DevOps+roles" alt="Typing SVG" />
+</a>
 
 <br/>
 
-<a href="https://github.com/obuli007">
-<img src="https://img.shields.io/badge/GitHub-Profile-0F172A?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://www.linkedin.com/in/obuli-raj-a75b2a143">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
+Entry-level AWS Cloud professional building and automating infrastructure with Terraform, Docker and Jenkins.
 
 </div>
 
 ---
 
-<h2 align="center"> PROFESSIONAL SUMMARY </h2>
+## About Me
 
-<img align="right" width="250" src="https://skillicons.dev/icons?i=aws,docker,terraform,kubernetes,jenkins,linux&perline=2"/>
-
-### Hello, I'm Obuliraj 👋
-
-An aspiring **AWS Cloud & DevOps Engineer** focused on building, deploying and automating cloud infrastructure.
-
-I enjoy working with cloud technologies, infrastructure automation, containerization and continuous integration workflows.
-
-- ☁️ AWS Cloud Infrastructure
-- 🏗️ Infrastructure as Code using Terraform
-- 🐳 Docker & Containerization
-- ⚙️ Jenkins & CI/CD
-- 🐧 Linux & Networking
-- 🚀 Hands-on technical project development
-
-<br clear="right"/>
+BE Computer Science graduate (2020), currently focused on AWS Cloud and DevOps through hands-on practice.
+I build and automate AWS infrastructure with Terraform, deploy Docker applications on EC2, and practise CI/CD with Jenkins.
+Strong in Linux and networking fundamentals, with a clear goal of starting my career as a Cloud Engineer.
 
 ---
 
-<h2 align="center"> TECHNICAL EXPERTISE </h2>
+## Technical Skills
 
-### ☁️ Cloud Computing
+**AWS**
 
-<p>
-<img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
-<img src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white"/>
-<img src="https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white"/>
-<img src="https://img.shields.io/badge/IAM-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/VPC-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/CloudWatch-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-</p>
+![EC2](https://img.shields.io/badge/Amazon%20EC2-FF9900?style=flat-square)
+![S3](https://img.shields.io/badge/Amazon%20S3-FF9900?style=flat-square)
+![IAM](https://img.shields.io/badge/IAM-FF9900?style=flat-square)
+![VPC](https://img.shields.io/badge/VPC-FF9900?style=flat-square)
+![EBS](https://img.shields.io/badge/EBS-FF9900?style=flat-square)
+![EFS](https://img.shields.io/badge/EFS-FF9900?style=flat-square)
+![ALB](https://img.shields.io/badge/Application%20Load%20Balancer-FF9900?style=flat-square)
+![Auto Scaling](https://img.shields.io/badge/Auto%20Scaling-FF9900?style=flat-square)
+![CloudWatch](https://img.shields.io/badge/CloudWatch-FF9900?style=flat-square)
 
-**Core Services:** EC2 | S3 | IAM | VPC | EBS | EFS | ALB | Auto Scaling | CloudWatch
+**DevOps**
 
-### ⚙️ DevOps & Automation
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes%20(Fundamentals)-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,jenkins,docker,kubernetes,terraform,linux,bash,python&theme=dark"/>
-</p>
+**Linux & Networking**
 
-**Tools:** Git | GitHub | Jenkins | Docker | Kubernetes | Terraform | Linux | Python | Bash
-
-### 🌐 Networking Fundamentals
-
-- IP Addressing
-- DNS
-- TCP / UDP
-- HTTP / HTTPS
-- Ports and Protocols
-- Public & Private Networking
-- VPC and Subnetting
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python%20(Basics)-3776AB?style=flat-square&logo=python&logoColor=white)
+![Networking](https://img.shields.io/badge/IP%20%7C%20DNS%20%7C%20TCP%2FUDP%20%7C%20HTTP%2FHTTPS%20%7C%20Ports-0EA5E9?style=flat-square)
 
 ---
 
-<h2 align="center"> FEATURED PROJECTS </h2>
+## Featured Projects
 
-### 01 | AWS Infrastructure Automation with Terraform
+<table>
+<tr>
+<td width="33%" valign="top">
 
-**Enterprise-style AWS Infrastructure Deployment**
+**AWS Infrastructure Automation using Terraform**
 
-Designed and deployed modular AWS infrastructure using Terraform.
+VPC, Security Groups, Application Load Balancer, Launch Template and Auto Scaling Group provisioned as code.
 
-**Implementation:**
-- VPC and Subnet configuration
-- Internet Gateway and Route Tables
-- Security Groups
-- EC2 Launch Templates
-- Application Load Balancer
-- Auto Scaling Groups
-- Target Groups and Health Checks
+`Terraform` `VPC` `ALB` `Auto Scaling`
 
-**Tech Stack:** AWS | Terraform | EC2 | VPC | ALB | ASG
-
-<a href="https://github.com/obuli007">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/obuli007/aws-terraform-cloudops">
+<img src="https://img.shields.io/badge/View%20Repository-FF9900?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
----
+</td>
+<td width="33%" valign="top">
 
-### 02 | AWS EC2 Docker Portfolio Deployment
+**AWS Docker Portfolio Deployment**
 
-**Containerized Application Deployment**
+Containerised portfolio application deployed on AWS EC2 using Docker.
 
-- Launched AWS EC2 instance
-- Installed and configured Docker
-- Built custom Docker image
-- Created and managed containers
-- Deployed Python portfolio application
-- Exposed application through port 80
-
-**Tech Stack:** AWS EC2 | Linux | Docker | Python
+`AWS EC2` `Docker` `Linux`
 
 <a href="https://github.com/obuli007/aws-devops-portfolio">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/View%20Repository-FF9900?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
----
+</td>
+<td width="33%" valign="top">
 
-### 03 | Jenkins & Docker on AWS
+**Jenkins and Docker Practical Project**
 
-**Hands-on CI/CD Environment Practice**
+Hands-on CI/CD practice with Jenkins and Docker on AWS.
 
-- Jenkins installation on AWS EC2
-- Docker environment configuration
-- GitHub repository integration
-- Jenkins and Docker command practice
-
-**Tech Stack:** AWS EC2 | Jenkins | Docker | GitHub
+`Jenkins` `Docker` `AWS` `CI/CD`
 
 <a href="https://github.com/obuli007/jenkins-docker-aws">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/View%20Repository-FF9900?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+
+</td>
+</tr>
+</table>
 
 ---
 
-<h2 align="center"> GITHUB ANALYTICS </h2>
+## GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=obuli007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=obuli007&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=obuli007&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=obuli007&show_icons=true&hide_border=false&border_color=1F2A44&bg_color=0B1426&title_color=FF9900&icon_color=38BDF8&text_color=E5E7EB&hide=contribs&count_private=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=obuli007&layout=compact&hide_border=false&border_color=1F2A44&bg_color=0B1426&title_color=FF9900&text_color=E5E7EB" alt="Top Languages" />
 
 </div>
 
 ---
 
-<h2 align="center"> CONTRIBUTION ACTIVITY </h2>
+## Contact
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=obuli007&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-</div>
-
----
-
-<h2 align="center"> CURRENT LEARNING PATH </h2>
-
-| Domain | Focus |
-|---|---|
-| AWS | Cloud Infrastructure & Services |
-| Linux | System Administration |
-| Git | Version Control |
-| Jenkins | CI/CD Automation |
-| Docker | Containerization |
-| Kubernetes | Container Orchestration |
-| Terraform | Infrastructure as Code |
-
----
-
-<h2 align="center"> CONNECT WITH ME </h2>
-
-<div align="center">
-
-<a href="https://github.com/obuli007">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
 
 <a href="https://www.linkedin.com/in/obuli-raj-a75b2a143">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:obulirajs2016@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:0F4C81,100:020617&height=120&section=footer"/>
+<sub>Open to entry-level opportunities: AWS Cloud Engineer, Cloud Support Engineer, Cloud Operations Engineer and Junior DevOps Engineer.</sub>
 
-**BUILDING SKILLS. AUTOMATING INFRASTRUCTURE. GROWING IN CLOUD.**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:FF9900,100:0B1426&section=footer" width="100%" alt="" />
 
 </div>
