@@ -24,7 +24,7 @@
 
 ## 🧑‍💻 About Me
 
-- 📍 Aspiring AWS Cloud Engineer based in Salem, Tamil Nadu, India.
+- 📍 Aspiring AWS Cloud Engineer
 - 🔧 Practising cloud infrastructure, deployment automation and Infrastructure as Code through hands-on projects.
 - 🎯 Interested in AWS Cloud, Junior DevOps, Cloud Support, Cloud Operations and Junior SRE opportunities.
 
