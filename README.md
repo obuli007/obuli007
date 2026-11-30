@@ -3,7 +3,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:101C32,50:173B63,100:FF9900&text=OBULIRAJ&fontSize=52&fontColor=FFFFFF&fontAlignY=42&desc=AWS%20CLOUD%20%7C%20DEVOPS%20%7C%20CLOUD%20OPERATIONS&descSize=15&descAlignY=70&descColor=FFFFFF" width="100%" />
 
-# Obuliraj
 
 ### AWS Cloud Engineer | Junior DevOps Engineer
 
@@ -18,7 +17,7 @@ Cloud infrastructure • Deployment automation • Infrastructure as Code
 
 ## ABOUT ME
 
-- Aspiring AWS Cloud and DevOps professional based in Salem, Tamil Nadu, India.
+- Aspiring AWS Cloud and DevOps professional
 - Hands-on practice in AWS infrastructure, CI/CD automation and Terraform.
 - Interested in AWS Cloud Engineer, Junior DevOps, Cloud Support, Cloud Operations and Junior SRE roles.
 
